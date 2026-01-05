@@ -1,16 +1,26 @@
-# gemini_gpt
+# GeminiGPT – Flutter AI Chat Application
 
-A new Flutter project.
+GeminiGPT is a Flutter-based artificial intelligence chat application developed using the Google Gemini API.  
+The application provides a scalable and clean architecture with features such as theme management (Light/Dark mode), a modern chat interface, and state management.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🤖 Google Gemini API integration
+- 💬 Real-time chat interface
+- 🌗 Light / Dark mode support (Riverpod)
+- 🧩 Modular and clean architecture
+- ⏳ Typing indicator
+- 🔐 Secure API key management using `.env`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠 Technologies Used
+
+- **Flutter**
+- **Dart**
+- **Riverpod (StateNotifier)**
+- **Google Generative AI (Gemini)**
+- **flutter_dotenv**
+
